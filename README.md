@@ -1,5 +1,10 @@
 # Fetcher 🚀
 
+[![Aperçu](docs/preview.png)](https://fetcher.161.97.69.138.sslip.io)
+
+**Démo en ligne :** https://fetcher.161.97.69.138.sslip.io
+
+
 Fetcher is a React-based application built with Vite, designed to make HTTP requests and display responses. It includes features like request history, type declaration generation, and more.
 
 ## Tech Stack 🛠️
